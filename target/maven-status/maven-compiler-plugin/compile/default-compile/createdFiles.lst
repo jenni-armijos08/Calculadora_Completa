@@ -1,0 +1,9 @@
+ec\edu\espoch\calculadorainterface\model\access\InterCalculadora.class
+ec\edu\espoch\calculadorainterface\controller\interfaces\ControllerInterfaces.class
+ec\edu\espoch\calculadorainterface\SecondaryController.class
+ec\edu\espoch\calculadorainterface\controller\model\ControllerModel.class
+ec\edu\espoch\calculadorainterface\PrimaryController.class
+ec\edu\espoch\calculadorainterface\App.class
+module-info.class
+ec\edu\espoch\calculadorainterface\model\object\Calculadora.class
+ec\edu\espoch\calculadoras\model\data\Calculadoras.class

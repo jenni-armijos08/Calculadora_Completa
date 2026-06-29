@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="620.0"
+            prefWidth="850.0"
+            styleClass="mainFxmlClass"
+            stylesheets="@/styles/interfacescalculadora.css"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="ec.edu.espoch.calculadorainterface.controller.interfaces.ControllerInterfaces">
+
+    <VBox alignment="TOP_CENTER"
+          spacing="20"
+          AnchorPane.topAnchor="20"
+          AnchorPane.leftAnchor="40"
+          AnchorPane.rightAnchor="40"
+          AnchorPane.bottomAnchor="20">
+
+        <!-- ================== ENCABEZADO ================== -->
+
+        <VBox alignment="CENTER"
+              spacing="8"
+              style="-fx-background-color:rgba(255,255,255,0.25);
+                     -fx-background-radius:25;
+                     -fx-border-color:rgba(255,255,255,0.75);
+                     -fx-border-radius:25;
+                     -fx-border-width:2;
+                     -fx-padding:22;
+                     -fx-effect:dropshadow(gaussian,rgba(255,255,255,0.45),30,0.4,0,0);">
+
+            <Label text="🧮 CALCULADORA BÁSICA"
+                   styleClass="titulo"/>
+
+            <Label text="ESPOCH - SEDE ORELLANA"
+                   styleClass="subtitulo"/>
+
+            <Label text="📐 Matemáticas • Ciencia • Tecnología"
+                   style="-fx-font-size:15px;
+                          -fx-font-style:italic;
+                          -fx-text-fill:white;"/>
+
+        </VBox>
+
+        <!-- ================== PANEL DATOS ================== -->
+
+        <VBox spacing="18"
+              maxWidth="520"
+              style="-fx-background-color:rgba(255,255,255,0.20);
+                     -fx-background-radius:25;
+                     -fx-border-color:rgba(255,255,255,0.70);
+                     -fx-border-radius:25;
+                     -fx-border-width:2;
+                     -fx-padding:28;
+                     -fx-effect:dropshadow(gaussian,rgba(255,255,255,0.45),30,0.4,0,0);">
+
+            <Label text="Primer número"
+                   styleClass="etiqueta"/>
+
+            <TextField fx:id="txtNumero1"
+                       promptText="Ingrese el primer número"
+                       styleClass="campo-texto"/>
+
+            <Label text="Segundo número"
+                   styleClass="etiqueta"/>
+
+            <TextField fx:id="txtNumero2"
+                       promptText="Ingrese el segundo número"
+                       styleClass="campo-texto"/>
+
+        </VBox>
+
+        <!-- ================== BOTONES ================== -->
+
+        <GridPane alignment="CENTER"
+                  hgap="15"
+                  vgap="15">
+
+            <Button GridPane.rowIndex="0"
+                    GridPane.columnIndex="0"
+                    prefWidth="180"
+                    prefHeight="55"
+                    text="➕ SUMAR"
+                    onAction="#sumar"
+                    styleClass="boton-operacion"/>
+
+            <Button GridPane.rowIndex="0"
+                    GridPane.columnIndex="1"
+                    prefWidth="180"
+                    prefHeight="55"
+                    text="➖ RESTAR"
+                    onAction="#restar"
+                    styleClass="boton-operacion"/>
+
+            <Button GridPane.rowIndex="1"
+                    GridPane.columnIndex="0"
+                    prefWidth="180"
+                    prefHeight="55"
+                    text="✖ MULTIPLICAR"
+                    onAction="#multiplicar"
+                    styleClass="boton-operacion"/>
+
+            <Button GridPane.rowIndex="1"
+                    GridPane.columnIndex="1"
+                    prefWidth="180"
+                    prefHeight="55"
+                    text="➗ DIVIDIR"
+                    onAction="#dividir"
+                    styleClass="boton-operacion"/>
+
+        </GridPane>
+
+        <!-- ================== RESULTADO ================== -->
+
+        <VBox alignment="CENTER"
+              spacing="12"
+              prefWidth="520"
+              styleClass="contenedor-resultado">
+
+            <Label text="RESULTADO"
+                   styleClass="resultado-titulo"/>
+
+            <Label fx:id="lblResultado"
+                   text="0"
+                   styleClass="resultado-valor"/>
+
+            <Label fx:id="lblMensaje"
+                   wrapText="true"
+                   styleClass="mensaje"/>
+
+        </VBox>
+
+        <!-- ================== BOTÓN LIMPIAR ================== -->
+
+        <Button text="🗑 LIMPIAR CALCULADORA"
+                prefWidth="350"
+                prefHeight="55"
+                styleClass="boton-limpiar"
+                onAction="#limpiar"/>
+
+    </VBox>
+
+</AnchorPane>
